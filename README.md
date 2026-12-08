@@ -1,3 +1,5 @@
+<img src="profile_photo.png" alt="Photo" width="180" align="left" hspace="15">
+
 # ALEXEY ERMOLAEV
 **Senior Frontend / Product Fullstack Engineer (TypeScript, React, Python / FastAPI)**
 
